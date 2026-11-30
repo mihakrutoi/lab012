@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Гамма ре мажор",
+    "category": "скрипка",
+    "amount": 20,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Аккорды песни",
+    "category": "гитара",
+    "amount": 30,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Этюд на легато",
+    "category": "скрипка",
+    "amount": 25,
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Чтение с листа",
+    "category": "пиано",
+    "amount": 15,
+    "completed": true
+  }
+]
